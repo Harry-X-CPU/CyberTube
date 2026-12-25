@@ -1,0 +1,17 @@
+CyberTube uses three separate, unmodified programs. They are not part of CyberTube and keep their own licences.
+
+yt-dlp.exe  (version 2026.12.12)
+  Finds videos. The yt-dlp code is public domain (The Unlicense); the ready-made Windows program also contains
+  parts under the GNU General Public License v3 or later, so the program as a whole is under GPLv3+.
+  Source, licences and newer versions:  https://github.com/yt-dlp/yt-dlp
+  YouTube changes often. If videos stop working, put a newer yt-dlp.exe in this folder.
+
+ffmpeg.exe  (version 8.1.1, full build by gyan.dev)
+  Decodes picture and sound. GNU General Public License v3 (ffmpeg-LICENSE.txt); build details are in ffmpeg-README.txt.
+  Source:  https://github.com/FFmpeg/FFmpeg/commit/239f2c733d   Build:  https://www.gyan.dev/ffmpeg/builds/
+
+qjs.exe  (QuickJS-ng 0.19.0)
+  Helps yt-dlp with videos that need your own YouTube sign-in; not used otherwise. MIT licence (qjs-LICENSE.txt).
+  Source:  https://github.com/quickjs-ng/quickjs
+
+All are started hidden, only while CyberTube is in use, and are closed when the TV is off or V is away.
