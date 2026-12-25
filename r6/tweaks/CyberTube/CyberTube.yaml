@@ -1,0 +1,11 @@
+# captions stay empty here: the script writes the words (CyberTubeAction.Name), a key in front of them would blank the whole line
+# the extra line in the TV's own menu; same button and look as the game's "Next Channel"
+Interactions.CyberTubeTune:
+  $base: Interactions.Next
+  name: CyberTubeTune
+  caption: LocKey#0
+
+Interactions.CyberTubeChoose:
+  $base: Interactions.Next
+  name: CyberTubeChoose
+  caption: LocKey#0
